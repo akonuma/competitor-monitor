@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="ja"><head prefix="og: http://ogp.me/ns#"><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><script src="https://j.wovn.io/1" async="true" data-wovnio="key=QLeFbd&amp;backend=true&amp;currentLang=ja&amp;defaultLang=ja&amp;urlPattern=path&amp;version=1.29.4&amp;backendVersion=WOVN.php_1.10.1&amp;langParamName=wovn" data-wovnio-cache-time="202612010143+0000"> </script>
+<!DOCTYPE html><html lang="ja"><head prefix="og: http://ogp.me/ns#"><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><script src="https://j.wovn.io/1" async="true" data-wovnio="key=QLeFbd&amp;backend=true&amp;currentLang=ja&amp;defaultLang=ja&amp;urlPattern=path&amp;version=1.29.5&amp;backendVersion=WOVN.php_1.10.1&amp;langParamName=wovn" data-wovnio-cache-time="202612030229+0000"> </script>
 
 <!-- STRIGHT ONE Tag Auto Control Script Start for Prod https://sbpayment.jp/ -->
 <script type="text/javascript" src="https://cdn01.stright.bizris.com/js/cookie_consent_block.js" charset="UTF-8" data-site-id="SIT-7a17932b-a799-4e1c-9e9e-8e4703b6223a"></script>
@@ -59,7 +59,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 })(window,document,'script','dataLayer','GTM-MRQRDWV');</script>
 <!-- End Google Tag Manager -->
 
-<link rel="alternate" hreflang="en" href="https://www.sbpayment.jp/en/?_=1796089276052"><link rel="alternate" hreflang="ja" href="https://www.sbpayment.jp/?_=1796089276052"><link rel="alternate" hreflang="x-default" href="https://www.sbpayment.jp/?_=1796089276052"></head>
+<link rel="alternate" hreflang="en" href="https://www.sbpayment.jp/en/"><link rel="alternate" hreflang="ja" href="https://www.sbpayment.jp/"><link rel="alternate" hreflang="x-default" href="https://www.sbpayment.jp/"></head>
 
 <body>
   <!-- Google Tag Manager (noscript) -->
@@ -1698,6 +1698,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               
               <li class="modListNews__item">
                 
+                <a href="https://www.sbpayment.jp/news/info/2026/20261203_001630/">
+                  <time class="time" datetime="2026-12-03">2026.12.03</time>
+                  <span class="category"><span>お知らせ</span></span>
+                  <p class="title">システムメンテナンスに伴う「新規お申し込みフォーム」および「加盟店ポータル」一時停止のお知らせ</p>
+                </a>
+                
+              </li>
+              
+              <li class="modListNews__item">
+                
                 <a href="https://www.sbpayment.jp/news/press/2026/20261201_001626/">
                   <time class="time" datetime="2026-12-01">2026.12.01</time>
                   <span class="category"><span>プレスリリース</span></span>
@@ -1712,16 +1722,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                   <time class="time" datetime="2026-12-01">2026.12.01</time>
                   <span class="category"><span>セミナー</span></span>
                   <p class="title">"売れる"だけで終わらせない、Shopify ECの成長設計<br><span style="font-size:70%;">～コスメ・食品・アパレルの構築・決済・定期購入のポイント～</span></p>
-                </a>
-                
-              </li>
-              
-              <li class="modListNews__item">
-                
-                <a href="https://growth-partners.co.jp/pay-invoice-by-creditcard/" target="_blank" rel="noopener noreferrer">
-                  <time class="time" datetime="2026-11-24">2026.11.24</time>
-                  <span class="category"><span>お知らせ</span></span>
-                  <p class="title">「GROWTH PARTNERS」の請求書カード払い紹介記事に「SBPS請求書カード払い」が掲載されました</p>
                 </a>
                 
               </li>
