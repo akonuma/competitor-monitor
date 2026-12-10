@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="ja"><head prefix="og: http://ogp.me/ns#"><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><script src="https://j.wovn.io/1" async="true" data-wovnio="key=QLeFbd&amp;backend=true&amp;currentLang=ja&amp;defaultLang=ja&amp;urlPattern=path&amp;version=1.29.7&amp;backendVersion=WOVN.php_1.10.1&amp;langParamName=wovn" data-wovnio-cache-time="202612080557+0000"> </script>
+<!DOCTYPE html><html lang="ja"><head prefix="og: http://ogp.me/ns#"><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><script src="https://j.wovn.io/1" async="true" data-wovnio="key=QLeFbd&amp;backend=true&amp;currentLang=ja&amp;defaultLang=ja&amp;urlPattern=path&amp;version=1.29.8&amp;backendVersion=WOVN.php_1.10.1&amp;langParamName=wovn" data-wovnio-cache-time="202612101558+0000"> </script>
 
 <!-- STRIGHT ONE Tag Auto Control Script Start for Prod https://sbpayment.jp/ -->
 <script type="text/javascript" src="https://cdn01.stright.bizris.com/js/cookie_consent_block.js" charset="UTF-8" data-site-id="SIT-7a17932b-a799-4e1c-9e9e-8e4703b6223a"></script>
@@ -1280,7 +1280,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     </figure>
                     <div class="cont">
                       <div class="status__wrapper">
-                        <span class="status"><span>申込受付中</span></span>
+                        <span class="status status--end"><span>開催終了</span></span>
                       </div>
                       <div class="title">
                         ゲーム開発の「今」を、1日で。ゲーム開発者向けのツール、ミドルウェア、ソリューションの展示会
@@ -1299,7 +1299,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     </figure>
                     <div class="cont">
                       <div class="status__wrapper">
-                        <span class="status"><span>申込受付中</span></span>
+                        <span class="status status--end"><span>開催終了</span></span>
                       </div>
                       <div class="title">
                         クリニック開業カンファレンス2026 ～完全ロードマップ～
@@ -1318,7 +1318,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     </figure>
                     <div class="cont">
                       <div class="status__wrapper">
-                        <span class="status"><span>申込受付中</span></span>
+                        <span class="status status--end"><span>開催終了</span></span>
                       </div>
                       <div class="title">
                         開業後3ヶ月以内の黒字化率64%の実績に学ぶ歯科開業・経営セミナー ～開業前の物件選び・資金設計から、開業後のキャッシュレス・コスト削減まで～
