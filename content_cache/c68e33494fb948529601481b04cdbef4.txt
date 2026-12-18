@@ -5676,6 +5676,19 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                               
                           </a>
                         </li><li class="mt-6 w-full first:mt-0 lg:mt-6">
+                          <a class="js-shift-text js-hover-gradient-opacity flex w-full items-center bg-clip-text text-gray-2 transition-colors duration-400 ease-main hover:text-transparent lg:py-3 lg:text-black-1" href="/contact/partner.html" target="_self" data-gtm-click="nav_click" data-gtm-category="footer_nav" data-gtm-label="提携・協業について">
+                            
+                              <span class="f--en relative inline-block overflow-hidden text-14 leading-14 lg:whitespace-nowrap">
+                                <span class="js-animate-bg block w-full gradient-bg bg-clip-text py-4" data-target>
+                                  提携・協業について
+                                </span>
+                                <span class="js-animate-bg absolute top-0 left-0 block w-full translate-y-full gradient-bg bg-clip-text py-4" data-target aira-hidden="true">
+                                  提携・協業について
+                                </span>
+                              </span>
+                              
+                          </a>
+                        </li><li class="mt-6 w-full first:mt-0 lg:mt-6">
                           <a class="js-shift-text js-hover-gradient-opacity flex w-full items-center bg-clip-text text-gray-2 transition-colors duration-400 ease-main hover:text-transparent lg:py-3 lg:text-black-1" href="https://company.dgft.jp/" target="_blank" data-gtm-click="nav_click" data-gtm-category="footer_nav" data-gtm-label="企業情報">
                             
                               <span class="f--en relative inline-block overflow-hidden text-14 leading-14 lg:whitespace-nowrap">
