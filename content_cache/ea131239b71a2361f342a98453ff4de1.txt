@@ -27,17 +27,17 @@
 
     <!-- css -->
 
-<link rel="stylesheet" href="/common/css/core.css?ver=202612171542">
+<link rel="stylesheet" href="/common/css/core.css?ver=202612211059">
 
 
-<link rel="preload" href="/common/css/common.css?ver=202612171542" as="style"
+<link rel="preload" href="/common/css/common.css?ver=202612211059" as="style"
       onload="this.onload=null;this.rel='stylesheet'">
-<noscript><link rel="stylesheet" href="/common/css/common.css?ver=202612171542"></noscript>
+<noscript><link rel="stylesheet" href="/common/css/common.css?ver=202612211059"></noscript>
 
 
-<link rel="preload" href="/common/css/footer.css?ver=202612171542" as="style"
+<link rel="preload" href="/common/css/footer.css?ver=202612211059" as="style"
       onload="this.onload=null;this.rel='stylesheet'">
-<noscript><link rel="stylesheet" href="/common/css/footer.css?ver=202612171542"></noscript>
+<noscript><link rel="stylesheet" href="/common/css/footer.css?ver=202612211059"></noscript>
 <link rel="preload" href="/common/css/lib/splide-core.min.css" as="style"
       onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="/common/css/lib/splide-core.min.css"></noscript>
@@ -117,11 +117,11 @@
 </script>
 
 <!-- TOP用CSS/JS -->
-<link rel="stylesheet" href="/top/css/style.css?ver=202612171542">
+<link rel="stylesheet" href="/top/css/style.css?ver=202612211059">
 <link rel="preload" href="/common/js/lib/swiper-bundle.min.css" as="style"
       onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="/common/js/lib/swiper-bundle.min.css"></noscript>
-<script src="/top/js/script.js?ver=202612171542"></script>
+<script src="/top/js/script.js?ver=202612211059"></script>
 </head>
 <body>
 <!-- COMMON INCLUDE: HEADER --> <a class="u-skip-link" href="#main">
@@ -958,6 +958,59 @@
 							
 							<ul class="p-topNewsList">
 								
+									<li class="p-topNewsListItem hide_if_ja">
+	<div class="p-topNewsListItem__head">
+		<time class="p-topNewsListItem__date" datetime="2026-12-21">2026.12.21</time>
+		<ul class="p-topNewsListItem__tagList">
+		
+		<li class="p-topNewsListItem__tag">
+		
+		
+		<span class="c-tag c-tag--ir">IRニュース</span>
+		
+		
+		</li>
+		
+		<li class="p-topNewsListItem__tag"><span class="c-tag c-tag--white">適時開示・任意開示</span></li>
+		</ul>
+		<!--  -->
+	</div>
+	<div class="p-topNewsListItem__body">
+		<p class="p-topNewsListItem__title"><a href="
+	/news/pdf/20261221_gmo_pg_ir_kaiji_en.pdf
+		
+		
+" target="_blank">Notice Concerning Controlling Shareholders, etc.</a></p>
+	</div>
+</li>
+
+
+
+	
+<li class="p-topNewsListItem hide_if_en">
+	<div class="p-topNewsListItem__head">
+		<time class="p-topNewsListItem__date" datetime="2026-12-21">2026.12.21</time>
+		<ul class="p-topNewsListItem__tagList">
+		
+		<li class="p-topNewsListItem__tag">
+		
+		
+		<span class="c-tag c-tag--ir">IRニュース</span>
+		
+		
+		</li>
+		
+		<li class="p-topNewsListItem__tag"><span class="c-tag c-tag--white">適時開示・任意開示</span></li>
+		</ul>
+		<!--  -->
+	</div>
+	<div class="p-topNewsListItem__body">
+		<p class="p-topNewsListItem__title"><a href="/news/pdf/20261221_gmo_pg_ir_kaiji.pdf" target="_blank">支配株主等に関する事項について</a></p>
+	</div>
+</li>
+
+
+								
 									<li class="p-topNewsListItem hide_if_en">
 	<div class="p-topNewsListItem__head">
 		<time class="p-topNewsListItem__date" datetime="2026-12-17">2026.12.17</time>
@@ -1431,9 +1484,15 @@
 
 
 								
-									<li class="p-topNewsListItem hide_if_ja">
+							</ul>
+						</div>
+						<div class="p-topNewsTabContent__item">
+                            <ul class="p-topNewsList">
+							
+							
+								<li class="p-topNewsListItem hide_if_ja">
 	<div class="p-topNewsListItem__head">
-		<time class="p-topNewsListItem__date" datetime="2026-11-13">2026.11.13</time>
+		<time class="p-topNewsListItem__date" datetime="2026-12-21">2026.12.21</time>
 		<ul class="p-topNewsListItem__tagList">
 		
 		<li class="p-topNewsListItem__tag">
@@ -1444,16 +1503,16 @@
 		
 		</li>
 		
-		<li class="p-topNewsListItem__tag"><span class="c-tag c-tag--white">決算短信</span></li>
+		<li class="p-topNewsListItem__tag"><span class="c-tag c-tag--white">適時開示・任意開示</span></li>
 		</ul>
 		<!--  -->
 	</div>
 	<div class="p-topNewsListItem__body">
 		<p class="p-topNewsListItem__title"><a href="
-	/news/pdf/20261113_gmo_pg_ir_consolidated_financial_en.pdf
+	/news/pdf/20261221_gmo_pg_ir_kaiji_en.pdf
 		
 		
-" target="_blank">Summary of Consolidated Financial Statements for Fiscal Year, FY2026 (IFRS)</a></p>
+" target="_blank">Notice Concerning Controlling Shareholders, etc.</a></p>
 	</div>
 </li>
 
@@ -1462,7 +1521,7 @@
 	
 <li class="p-topNewsListItem hide_if_en">
 	<div class="p-topNewsListItem__head">
-		<time class="p-topNewsListItem__date" datetime="2026-11-13">2026.11.13</time>
+		<time class="p-topNewsListItem__date" datetime="2026-12-21">2026.12.21</time>
 		<ul class="p-topNewsListItem__tagList">
 		
 		<li class="p-topNewsListItem__tag">
@@ -1473,22 +1532,16 @@
 		
 		</li>
 		
-		<li class="p-topNewsListItem__tag"><span class="c-tag c-tag--white">決算短信</span></li>
+		<li class="p-topNewsListItem__tag"><span class="c-tag c-tag--white">適時開示・任意開示</span></li>
 		</ul>
 		<!--  -->
 	</div>
 	<div class="p-topNewsListItem__body">
-		<p class="p-topNewsListItem__title"><a href="/news/pdf/20261113_gmo_pg_ir_tanshin.pdf" target="_blank">2026年9月期 決算短信[IFRS]</a></p>
+		<p class="p-topNewsListItem__title"><a href="/news/pdf/20261221_gmo_pg_ir_kaiji.pdf" target="_blank">支配株主等に関する事項について</a></p>
 	</div>
 </li>
 
 
-								
-							</ul>
-						</div>
-						<div class="p-topNewsTabContent__item">
-                            <ul class="p-topNewsList">
-							
 							
 								<li class="p-topNewsListItem hide_if_en">
 	<div class="p-topNewsListItem__head">
@@ -1962,59 +2015,6 @@
 	</div>
 	<div class="p-topNewsListItem__body">
 		<p class="p-topNewsListItem__title"><a href="/news/archive/20261113_gmo-pg_data.zip" target="_blank">データブック（2026年9月期）Excel版</a></p>
-	</div>
-</li>
-
-
-							
-								<li class="p-topNewsListItem hide_if_ja">
-	<div class="p-topNewsListItem__head">
-		<time class="p-topNewsListItem__date" datetime="2026-11-13">2026.11.13</time>
-		<ul class="p-topNewsListItem__tagList">
-		
-		<li class="p-topNewsListItem__tag">
-		
-		
-		<span class="c-tag c-tag--ir">IRニュース</span>
-		
-		
-		</li>
-		
-		<li class="p-topNewsListItem__tag"><span class="c-tag c-tag--white">適時開示・任意開示</span></li>
-		</ul>
-		<!--  -->
-	</div>
-	<div class="p-topNewsListItem__body">
-		<p class="p-topNewsListItem__title"><a href="
-	/news/pdf/20261113_gmo_pg_ir_kaiji_01_en.pdf
-		
-		
-" target="_blank">Notice Regarding Revision to Dividend Forecast</a></p>
-	</div>
-</li>
-
-
-
-	
-<li class="p-topNewsListItem hide_if_en">
-	<div class="p-topNewsListItem__head">
-		<time class="p-topNewsListItem__date" datetime="2026-11-13">2026.11.13</time>
-		<ul class="p-topNewsListItem__tagList">
-		
-		<li class="p-topNewsListItem__tag">
-		
-		
-		<span class="c-tag c-tag--ir">IRニュース</span>
-		
-		
-		</li>
-		
-		<li class="p-topNewsListItem__tag"><span class="c-tag c-tag--white">適時開示・任意開示</span></li>
-		</ul>
-		<!--  -->
-	</div>
-	<div class="p-topNewsListItem__body">
-		<p class="p-topNewsListItem__title"><a href="/news/pdf/20261113_gmo_pg_ir_kaiji_01.pdf" target="_blank">配当予想の修正に関するお知らせ</a></p>
 	</div>
 </li>
 
@@ -3775,7 +3775,7 @@
 <script src="/common/js/lib/micromodal.min.js"></script>
 <script src="/common/js/lib/scroll-hint.min.js"></script>
 <link rel="stylesheet" href="/common/js/lib/scroll-hint.css">
-<script src="/common/js/script.js?ver=202612171542"></script>
+<script src="/common/js/script.js?ver=202612211059"></script>
 	<script src="/common/js/lib/swiper-bundle.min.js" defer></script>
 <!-- GMOグループヘッダー -->
 <script type="text/javascript" charset="UTF-8" src="https://cache.img.gmo.jp/gmo/header/script.min.js" id="gmoheadertag" async="async"></script>
