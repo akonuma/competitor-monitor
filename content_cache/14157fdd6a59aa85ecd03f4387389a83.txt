@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="ja"><head prefix="og: http://ogp.me/ns#"><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><script src="https://j.wovn.io/1" async="true" data-wovnio="key=QLeFbd&amp;backend=true&amp;currentLang=ja&amp;defaultLang=ja&amp;urlPattern=path&amp;version=1.29.8&amp;backendVersion=WOVN.php_1.10.1&amp;langParamName=wovn" data-wovnio-cache-time="202612180204+0000"> </script>
+<!DOCTYPE html><html lang="ja"><head prefix="og: http://ogp.me/ns#"><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><script src="https://j.wovn.io/1" async="true" data-wovnio="key=QLeFbd&amp;backend=true&amp;currentLang=ja&amp;defaultLang=ja&amp;urlPattern=path&amp;version=1.29.8&amp;backendVersion=WOVN.php_1.10.1&amp;langParamName=wovn" data-wovnio-cache-time="202612250142+0000"> </script>
 
 <!-- STRIGHT ONE Tag Auto Control Script Start for Prod https://sbpayment.jp/ -->
 <script type="text/javascript" src="https://cdn01.stright.bizris.com/js/cookie_consent_block.js" charset="UTF-8" data-site-id="SIT-7a17932b-a799-4e1c-9e9e-8e4703b6223a"></script>
@@ -198,10 +198,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                         <li>
                           <p class="cont__title"><a href="/purpose/needs/">ユースケース</a></p>
                         </li>
-                        <li><a href="/purpose/needs/usecase/enterprise/">大企業向け</a></li>
+                        <li><a href="/purpose/needs/usecase/dental/">歯科医院向け</a></li>
                         <li><a href="/purpose/needs/usecase/game/">ゲーム事業者向け</a></li>
                         <li><a href="/purpose/needs/usecase/e-commerce/">物販（ネット通販／ECサイト）</a></li>
-                        <li><a href="/purpose/needs/usecase/dental/">歯科医院向け</a></li>
+                        <li><a href="/purpose/needs/usecase/enterprise/">大企業向け</a></li>
                         <li><a href="/purpose/needs/usecase/digitalcontent/">デジタルコンテンツ</a></li>
                         <li><a href="/purpose/needs/usecase/ticket-sales/">オンラインチケット</a></li>
                         <li><a href="/purpose/needs/usecase/hotel/">ホテル／宿泊業</a></li>
@@ -1123,6 +1123,29 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           </div>
         </section>
 
+        <section class="pageSection pageSection--clientLogos">
+          <div class="pageSection__inner">
+            <div class="topClientLogos">
+              <h2 class="modHeadingSection">多くの企業さまに<br class="modBpSp">ご利用いただいています</h2>
+              <p class="modTextDescription">業種・業界を問わず、幅広いビジネスの<br class="modBpSp">決済ニーズにお応えしています。</p>
+              <ul class="topClientLogos__list">
+                <li class="topClientLogos__item"><img src="/assets/img/top/logo_client_boardwalk.webp" alt="BOARDWALK" loading="lazy" width="439" height="202"></li>
+                <li class="topClientLogos__item"><img src="/assets/img/top/logo_client_cyberstep.webp" alt="CyberStep" loading="lazy" width="603" height="202"></li>
+                <li class="topClientLogos__item"><img src="/assets/img/top/logo_client_ebookjapan.webp" alt="ebookjapan" loading="lazy" width="406" height="202"></li>
+                <li class="topClientLogos__item"><img src="/assets/img/top/logo_client_horin.webp" alt="HORIN COSMETICS" loading="lazy" width="203" height="202"></li>
+                <li class="topClientLogos__item"><img src="/assets/img/top/logo_client_showroom.webp" alt="SHOWROOM" loading="lazy" width="551" height="202"></li>
+                <li class="topClientLogos__item"><img src="/assets/img/top/logo_client_jalan.webp" alt="じゃらん" loading="lazy" width="393" height="202"></li>
+                <li class="topClientLogos__item"><img src="/assets/img/top/logo_client_satofull.webp" alt="さとふる" loading="lazy" width="473" height="202"></li>
+                <li class="topClientLogos__item"><img src="/assets/img/top/logo_client_sanyo.webp" alt="SANYO" loading="lazy" width="465" height="202"></li>
+                <li class="topClientLogos__item"><img src="/assets/img/top/logo_client_hawks.webp" alt="福岡ソフトバンクホークス" loading="lazy" width="184" height="202"></li>
+                <li class="topClientLogos__item"><img src="/assets/img/top/logo_client_toho.webp" alt="TOHOシネマズ" loading="lazy" width="534" height="202"></li>
+                <li class="topClientLogos__item"><img src="/assets/img/top/logo_client_vitabrid.webp" alt="Vitabrid C12" loading="lazy" width="479" height="202"></li>
+                <li class="topClientLogos__item"><img src="/assets/img/top/logo_client_yahoo.webp" alt="Yahoo! JAPAN" loading="lazy" width="402" height="202"></li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
         <section class="pageSection pageSection--bgBlue">
           <div class="pageSection__inner">
             <h2 class="modHeadingSection">導入企業さまのお声</h2>
@@ -1740,12 +1763,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <div class="modListRecommend__wrapper jsTopSlider swiper">
               <ul class="modListRecommend swiper-wrapper">
                 <li class="modListRecommend__item swiper-slide">
-                  <a href="/service/asp/atone/">
+                  <a href="/purpose/needs/usecase/dental/">
                     <picture class="img">
                         <img src="/assets/img/top/img_recommend01.webp" alt="" loading="lazy" width="560" height="316">
                     </picture>
-                    <p class="category">決済サービス</p>
-                    <p class="text">atoneなら、届いてから払えて安心。さらにポイントも貯まる。</p>
+                    <p class="category">キャンペーン情報</p>
+                    <p class="text">日本歯科医師会の会員さま向け特別プランをご案内。PayPayのキャンペーンも延長中。</p>
                   </a>
                 </li>
                 <li class="modListRecommend__item swiper-slide">
